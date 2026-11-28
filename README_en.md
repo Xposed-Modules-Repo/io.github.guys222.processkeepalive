@@ -121,6 +121,21 @@ adb shell "cat /proc/<pid>/oom_score_adj"      # lower = less likely to be kille
 
 ## Changelog
 
+### v3.6.2 (build 4518)
+
+- New **Monitor** tab: real-time hidden-killer metrics (VMA slots, IO, FD capacity, threads, heap, network, LMK pressure, uptime, IO rate) plus page-keep "blocked / allowed" counts
+- Floating capsule bottom bar; app cards now have 6 tappable quick switches (anti-force-stop / anti-bg-kill / anti-kill / persistent / message / page)
+- Event page fully humanized and translated; all keep-alive actions are now recorded as events
+- Fixed "deep page keep switching itself back off": a config field was not read, so the value got overwritten on save
+- Fixed page-keep misjudgements: no redundant adj clamping when persistent/core is active; finishing destroys are also intercepted; corrected the misleading "page allowed" event text
+- Fixed kill-reason misjudgement: heap-exceed kills were treated as "user stopped"
+- Fixed keep-alive mark revocation on merged-ROM devices
+- Fixed system lag from high-frequency log spam / repeated reflection on some ROMs
+- Fixed a crash when tapping the app page
+- Fixed event page: module's own actions shown as an "unguarded app"; clone app keys shown as bare package names
+- Fixed UI: floating tab covering lists / can't scroll to bottom; dark-mode tab and detail dialog rendering white; "About clones" blocked on the app page
+- Fixed monitor risk score, IO rate and FD capacity always showing 0
+
 ### v3.6.1 (build 4469)
 
 - Fixed "still shows update available after installing the latest": a leftover version-number issue from old builds; the prompt disappears after upgrading and rebooting
