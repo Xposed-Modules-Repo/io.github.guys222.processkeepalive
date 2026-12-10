@@ -56,6 +56,21 @@ Five bottom tabs: **Apps / Home / Events / Processes / Settings**, with dark / l
 - **Processes** — live `system_server` process board (pid / state / oom_adj / RSS / uptime), with kill and snapshot export
 - **Settings** — individual keep-alive capability switches, priority level, persistent notification, config backup & restore
 
+## 🆕 New: Engine
+
+Keep-alive stops apps from being killed. This release adds the **Engine**:
+
+Put an app into an engine and it keeps running in the background on its own. Need several apps running all the time? Use several engines — up to 4, each independent. Every engine is its own real background space.
+
+- Use your phone normally; it runs in the background without covering your screen
+- Want to see it? Long-press the card to open a small floating window showing its live rendering
+- Cloned apps can be added too
+- An app inside an engine is seen by the system as "the target app is in the foreground", so its own notifications may not pop up. PKA includes a reminder feature for this, currently verified on a few ROMs only — not guaranteed on every device
+
+⚠️ Engines require ROOT. Because it is a real background, the app keeps running and rendering, which continuously uses CPU and battery — turn it off when you don't need it.
+
+All the original keep-alive features remain and work as before.
+
 ## What it does
 
 | Capability | Description | Default |
