@@ -69,6 +69,8 @@ Put an app into an engine and it keeps running in the background on its own. Nee
 
 ⚠️ Engines require ROOT. Because it is a real background, the app keeps running and rendering, which continuously uses CPU and battery — turn it off when you don't need it.
 
+v3.6.5 update: engine windows can now be freely resized in width and height with the content fully visible; fixed QQ message delays by guarding its messaging subprocess; can hide recent-task cards and pause engines with one tap; improved engine startup compatibility on devices such as Samsung.
+
 All the original keep-alive features remain and work as before.
 
 ## What it does
